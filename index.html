@@ -102,7 +102,7 @@ body.solid::before{background:var(--navy)}
 .act ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
 .act li{padding-left:22px;position:relative;line-height:1.4}
 .act li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--sun)}
-.ill{height:200px;background:var(--navy);display:block;width:100%}
+.ill{height:100%;background:var(--navy);display:block;width:100%}
 
 /* séance */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-radius:6px;overflow:hidden}
@@ -243,15 +243,15 @@ footer img{width:44px;vertical-align:middle;margin-right:10px}
       </div>
     </article>
     <article class="act">
-      <svg class="ill" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <div class="img" style="background:var(--navy)"><svg class="ill" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <rect width="400" height="200" fill="#1d2c42"/>
         <circle cx="300" cy="70" r="110" fill="#26384f"/>
         <circle cx="300" cy="70" r="70" fill="#2f4561"/>
         <path d="M0 160 Q100 120 200 150 T400 140 V200 H0Z" fill="#33465e"/>
         <circle cx="168" cy="72" r="14" fill="#f5b731"/><path d="M168 88 L168 128 M168 98 L146 114 M168 98 L192 86 M168 128 L154 160 M168 128 L184 160" stroke="#f5b731" stroke-width="9" stroke-linecap="round" fill="none"/>
         <circle cx="236" cy="76" r="13" fill="#fff"/><path d="M236 91 L238 128 M237 100 L216 92 M237 100 L258 112 M238 128 L226 160 M238 128 L252 160" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none"/>
-      </svg>
-      <div class="body" style="padding-top:24px">
+      </svg><span class="num">4</span></div>
+      <div class="body">
         <h3>Coaching personnalisé</h3>
         <p>Un accompagnement individuel, en extérieur ou à domicile, construit autour de vos objectifs et de vos besoins, pour un changement réel et durable.</p>
         <ul><li>Bilan et programme sur mesure</li><li>Suivi physique et mental</li><li>En extérieur ou à domicile</li></ul>
