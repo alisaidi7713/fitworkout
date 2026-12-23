@@ -118,15 +118,15 @@ body.solid::before{background:var(--navy)}
 .show i,.cshow i{animation-play-state:paused}.show.run i,.cshow.run i{animation-play-state:running}
 section.band{position:relative}
 .sep{position:absolute;left:50%;top:22px;display:flex;gap:8px;align-items:center;transform:translateX(-50%);pointer-events:none;z-index:2}
-.sep i{display:block;height:8px;border-radius:2px;background:var(--sun);transform:skewX(-30deg) translateX(-60px);opacity:0}
+.sep i{display:block;height:8px;background:var(--sun);clip-path:polygon(4.6px 0,100% 0,calc(100% - 4.6px) 100%,0 100%);transform:translateX(-60px);opacity:0;backface-visibility:hidden}
 .sep i:nth-child(1){width:70px}.sep i:nth-child(2){width:44px;background:light-dark(#1d2c42,#fff)}.sep i:nth-child(3){width:22px}
 .navyband .sep i:nth-child(2){background:#fff}
 .contact .sep i{background:#1d2c42}.contact .sep i:nth-child(2){background:#fff}
 .sep.run i{animation:sIn .7s cubic-bezier(.2,.9,.3,1) both,sPulse 4s ease-in-out 1.6s infinite}
 .sep.run i:nth-child(2){animation-delay:.12s,1.75s}.sep.run i:nth-child(3){animation-delay:.24s,1.9s}
-@keyframes sIn{to{transform:skewX(-30deg);opacity:1}}
-@keyframes sPulse{0%,70%,100%{transform:skewX(-30deg)}80%{transform:skewX(-30deg) translateX(10px)}90%{transform:skewX(-30deg) translateX(-3px)}}
-@media(prefers-reduced-motion:reduce){.sep i{transform:skewX(-30deg);opacity:1;animation:none!important}}
+@keyframes sIn{to{transform:none;opacity:1}}
+@keyframes sPulse{0%,70%,100%{transform:none}80%{transform:translateX(10px)}90%{transform:translateX(-3px)}}
+@media(prefers-reduced-motion:reduce){.sep i{transform:none;opacity:1;animation:none!important}}
 .show3 i{animation-name:shw3;animation-duration:15s}
 .show3 i:nth-of-type(2){animation-delay:-10s}.show3 i:nth-of-type(3){animation-delay:-5s}
 @keyframes shw3{0%,28%{opacity:1}33.3%,95%{opacity:0}100%{opacity:1}}
