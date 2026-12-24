@@ -230,7 +230,7 @@ footer img{width:44px;vertical-align:middle;margin-right:10px;filter:invert(1)}
     </div>
     <div class="cta"><a class="btn" href="#contact">Réserver une séance</a><a class="btn ghost" href="#activites">Découvrir les cours</a></div>
   </div>
-  <div class="pic" role="img" aria-label="Séances FitWorkout en plein air, face à la montagne Sainte-Victoire"><video id="hv" src="fitworkout-hero.mp4?v=3" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+  <div class="pic" role="img" aria-label="Séances FitWorkout en plein air, face à la montagne Sainte-Victoire"><video id="hv" src="fitworkout-hero.mp4?v=4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
 </section>
 
 <section class="strip"><div class="band"><div class="wrap">
@@ -395,7 +395,7 @@ footer img{width:44px;vertical-align:middle;margin-right:10px;filter:invert(1)}
 </div></div></footer>
 <script>{const els=document.querySelectorAll(".show,.cshow,.sep");if("IntersectionObserver"in window){const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("run");sio.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -25% 0px"});els.forEach(el=>sio.observe(el))}else els.forEach(el=>el.classList.add("run"))}</script>
 <script>{const h=document.querySelector("header"),hero=document.getElementById("top");if(h&&hero){const set=s=>{h.classList.toggle("solid",s);document.body.classList.toggle("solid",s)};if("IntersectionObserver"in window){const io=new IntersectionObserver(e=>set(!e[0].isIntersecting),{rootMargin:"-72px 0px 0px 0px"});io.observe(hero)}else set(true)}}</script>
-<script>{const v=document.getElementById("hv");if(v){const K=[[56.70,58.70,()=>.44],[58.70,59.70,d=>Math.min(.88,.65+.28*d)],[59.70,62,d=>Math.max(.38,.47-.07*d)]];let last="";const tick=()=>{const r=v.getBoundingClientRect(),f=Math.min(1,(r.width/r.height)/(16/9));let s="50% 50%";if(f<.999){const tt=v.currentTime;let c=.5;for(const[a,b,fn]of K)if(tt>=a&&tt<b){c=fn(tt-a);break}const p=Math.max(0,Math.min(1,(c-f/2)/(1-f)));s=(p*100).toFixed(1)+"% 50%"}if(s!==last){v.style.objectPosition=s;last=s}requestAnimationFrame(tick)};requestAnimationFrame(tick)}}</script>
+<script>{const v=document.getElementById("hv");if(v){const K=[[54.00,56.00,()=>.44],[56.00,57.00,d=>Math.min(.88,.65+.28*d)],[57.00,59,d=>Math.max(.38,.47-.07*d)]];let last="";const tick=()=>{const r=v.getBoundingClientRect(),f=Math.min(1,(r.width/r.height)/(16/9));let s="50% 50%";if(f<.999){const tt=v.currentTime;let c=.5;for(const[a,b,fn]of K)if(tt>=a&&tt<b){c=fn(tt-a);break}const p=Math.max(0,Math.min(1,(c-f/2)/(1-f)));s=(p*100).toFixed(1)+"% 50%"}if(s!==last){v.style.objectPosition=s;last=s}requestAnimationFrame(tick)};requestAnimationFrame(tick)}}</script>
 <script>{const v=document.getElementById("hv");if(v){v.muted=true;if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}else{const p=v.play();if(p&&p.catch)p.catch(()=>{})}}}</script>
 
 </body>
